@@ -5,8 +5,8 @@
 **[Contribute](#contributing)** · **[Request a Repo](#contributing)** · **[Share](#share)**
 
 ![GitHub stars](https://img.shields.io/github/stars/kokasexton/awesome-marketing-repos?style=social)
-![Last Updated](https://img.shields.io/badge/updated-November%202026-blue)
-![Repos](https://img.shields.io/badge/repos-141-brightgreen)
+![Last Updated](https://img.shields.io/badge/updated-December%202026-blue)
+![Repos](https://img.shields.io/badge/repos-142-brightgreen)
 
 ---
 
@@ -29,8 +29,9 @@
 
 ## 🆕 Recently Added
 
-*The latest additions to this list — updated November 2026.*
+*The latest additions to this list — updated December 2026.*
 
+- **[Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas)** — Built-in VideoStudio for product videos from a brief or supplied footage → [Video Production](#-video-production--motion)
 - **[obra/superpowers](https://github.com/obra/superpowers)** — ~311k-star agentic skills framework and working methodology → [AI Marketing Tools](#-ai-marketing-tools--agents)
 - **[affaan-m/ECC](https://github.com/affaan-m/ECC)** — Everything Claude Code: ~295k-star skills, memory, and security system → [AI Marketing Tools](#-ai-marketing-tools--agents)
 - **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** — ~110k-star persistent memory across Claude Code sessions → [AI Frameworks](#-ai-frameworks--llm-infrastructure)
@@ -495,6 +496,9 @@
 - **[appariciojunior/video-editor-skills](https://github.com/appariciojunior/video-editor-skills)** 🆕 `[Intermediate]` `Best for: creators editing talking-head and YouTube video` — Turns Claude Code into a first-pass DaVinci Resolve editor: transcript cuts, dead-air removal, jump-cut zooms, B-roll placement, music ducking, and captions. Note: CC BY-NC 4.0 (non-commercial).
   ![Stars](https://img.shields.io/github/stars/appariciojunior/video-editor-skills?style=flat-square)
 
+- **[Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas)** 🆕 `[Beginner]` `Best for: small teams making product videos from briefs or footage` — Orkas includes VideoStudio for turning a brief or supplied clips into a product video with captions and a cover in a local desktop workspace.
+  ![Stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=flat-square)
+
 ---
 
 ## 📢 Advertising & Paid Media
@@ -714,7 +718,7 @@ Other well-maintained awesome lists that complement this one.
 
 `#design` → [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · [taste-skill](https://github.com/Leonxlnx/taste-skill) · [claude-design-skill](https://github.com/jiji262/claude-design-skill) · [Frontend Design Toolkit](https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit) · [Penpot](https://github.com/penpot/penpot)
 
-`#video` → [HyperFrames](https://github.com/heygen-com/hyperframes) · [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) · [Remotion Skills](https://github.com/remotion-dev/skills) · [claude-code-video-toolkit](https://github.com/digitalsamba/claude-code-video-toolkit) · [claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) · [video-use](https://github.com/browser-use/video-use) · [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)
+`#video` → [HyperFrames](https://github.com/heygen-com/hyperframes) · [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) · [Remotion Skills](https://github.com/remotion-dev/skills) · [claude-code-video-toolkit](https://github.com/digitalsamba/claude-code-video-toolkit) · [claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) · [video-use](https://github.com/browser-use/video-use) · [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) · [Orkas](https://github.com/Orkas-AI/Orkas)
 
 `#experimentation` → [GrowthBook](https://github.com/growthbook/growthbook) · [PostHog](https://github.com/PostHog/posthog) · [Flagsmith](https://github.com/flagsmith/flagsmith)
 
@@ -985,6 +989,7 @@ Primary KPI: [METRIC]
 | [OneWave-AI/claude-skills](https://github.com/OneWave-AI/claude-skills) | [AI Tools](#-ai-marketing-tools--agents) |
 | [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | [Learning Resources](#-learning-resources--prompts) |
 | [OpenClaudia/openclaudia-skills](https://github.com/OpenClaudia/openclaudia-skills) | [AI Tools](#-ai-marketing-tools--agents) |
+| [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) | [Video Production](#-video-production--motion) |
 | [Ormus-Solutions/LibreUIUX-Claude-Code](https://github.com/Ormus-Solutions/LibreUIUX-Claude-Code) | [Design](#-design--creative-assets) |
 | [parcelvoy/platform](https://github.com/parcelvoy/platform) | [Email Marketing](#-email-marketing--automation) |
 | [penpot/penpot](https://github.com/penpot/penpot) | [Design](#-design--creative-assets) |
@@ -1052,4 +1057,4 @@ If you find this list useful, please ⭐ star it and share it with your marketin
 
 ---
 
-*Maintained by [@kokasexton](https://github.com/kokasexton) · Last updated November 2026 · 141 repos across 15 categories · Licensed [CC0 1.0](LICENSE)*
+*Maintained by [@kokasexton](https://github.com/kokasexton) · Last updated December 2026 · 142 repos across 15 categories · Licensed [CC0 1.0](LICENSE)*
