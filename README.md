@@ -273,6 +273,9 @@
 - **[extruct-ai/gtm-skills](https://github.com/extruct-ai/gtm-skills)** 🆕 `[Advanced]` `Best for: running outbound campaigns end to end from Claude Code` — 21 open-sourced outbound skills — hypothesis building, list building and enrichment, account research, email generation and verification, reply handling, and competitor monitoring. Built around the Extruct API.
   ![Stars](https://img.shields.io/github/stars/extruct-ai/gtm-skills?style=flat-square)
 
+- **[Autotouch-AI/autotouch-mcp](https://github.com/Autotouch-AI/autotouch-mcp)** `[Intermediate]` `Best for: B2B revenue teams & outbound reps` — Official remote Streamable HTTP MCP server for [Autotouch AI](https://www.autotouch.ai): connect Claude or ChatGPT to Research Tables, 5-provider verified email/mobile enrichment, multichannel email & LinkedIn sequences (with human review before messages go out), a 6-line parallel dialer, and 2-way HubSpot & Attio CRM sync.
+  ![Stars](https://img.shields.io/github/stars/Autotouch-AI/autotouch-mcp?style=flat-square)
+
 > ⚠️ **Note:** LinkedIn's Terms of Service restrict automated data collection. Always review the ToS and use these tools responsibly, especially in production environments.
 
 ---
