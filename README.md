@@ -501,6 +501,9 @@
 
 > **Start here if:** You're managing paid media and want better data visibility or AI-assisted optimization. `airbyte` pulls all your ad data into one place. `metabase` turns that data into dashboards your team can actually use. `mathiaschu/google-ads-analyzer` is the most direct Claude-native audit workflow here.
 
+- **[ww1049282751/meta-ad-library-brief-kit](https://github.com/ww1049282751/meta-ad-library-brief-kit)** `[Beginner]` `Best for: media buyers and DTC creative teams` — Zero-dependency MIT CLI & 17-column UTF-8 BOM CSV/JSON/Markdown creative brief kit for public Meta Ad Library research (companion to the local-first [AdPack](https://adpack.crisplo.com) Chrome/Edge Side Panel).
+  ![Stars](https://img.shields.io/github/stars/ww1049282751/meta-ad-library-brief-kit?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/ww1049282751/meta-ad-library-brief-kit?style=flat-square)
+
 - **[nocodb/nocodb](https://github.com/nocodb/nocodb)** `[Beginner]` `Best for: ad tracking databases without code` — Open-source Airtable alternative. Build ad tracking spreadsheets, campaign databases, and performance dashboards.
   ![Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=flat-square)
 
